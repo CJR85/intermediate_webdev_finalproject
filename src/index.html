@@ -2,20 +2,19 @@
 <html lang="en">
 
 <head>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500&display=swap" rel="stylesheet" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description"
-        content="Quickly and accurately calculate interest rates on loans with our easy-to-use interest rate calculator. Determine the interest you\'ll pay and make informed financial decisions. Try our free online calculator now." />
+        content="Quickly and accurately calculate interest rates on loans with our easy-to-use interest rate calculator. Determine the interest you'll pay and make informed financial decisions. Try our free online calculator now.">
     <title>Interest Rate Calculator - Quickly Calculate Interest on Loans</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500&display=swap" rel="stylesheet" />
     <link rel="icon" href="favicon.ico">
-    <script defer src="main.js"></script>
     <link rel="stylesheet" href=<%=require('./style.css')%> type="text/css" media="all" />
-
 </head>
 
 <body>
     <div class="container">
         <h1>Interest Rate Calculator</h1>
-
         <div class="input-wrapper">
             <div class="wrapper">
                 <label for="principal">Principal Amount</label>
@@ -37,7 +36,8 @@
         <button id="calculate-btn" onclick="calculate()">Calculate</button>
         <div id="result"></div>
     </div>
-    <!-- JavaScript -->
+
+    <!-- Link to the JavaScript file, placed just before the closing </body> -->
     <script src="script.js"></script>
 </body>
 
