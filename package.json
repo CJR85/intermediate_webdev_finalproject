@@ -1,5 +1,8 @@
 {
   "devDependencies": {
-    "jasmine": "^7.0.0"
+    "html-webpack-plugin": "^5.6.8",
+    "jasmine": "^7.0.0",
+    "webpack": "^5.113.0",
+    "webpack-cli": "^7.3.1"
   }
 }
