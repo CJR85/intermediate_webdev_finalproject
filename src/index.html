@@ -2,22 +2,18 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <!-- SEO Meta Tags -->
-    <title>Interest Rate Calculator - Calculate Loan & Savings Interest</title>
-    <meta name="description"
-        content="Calculate simple loan or savings interest quickly. Enter the principal, annual rate, and time in years to see the total interest and amount." />
-
-    <link rel="icon" href="./favicon.ico" type="image/x-icon" />
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="./src/style.css" />
-    <script defer src="./src/script.js"></script>
+    <link rel="icon" href="favicon.ico">
+    <link rel="stylesheet" href=<%=require('./style.css')%> type="text/css" media="all" />
+    <title>Interest Rate Calculator - Quickly Calculate Interest on Loans</title>
+    <meta name="description"
+        content="Quickly and accurately calculate interest rates on loans with our easy-to-use interest rate calculator. Determine the interest you\'ll pay and make informed financial decisions. Try our free online calculator now." />
+
+
 </head>
 
 <body>
-    <main class="container">
+    <div class="container">
         <h1>Interest Rate Calculator</h1>
 
         <div class="input-wrapper">
@@ -38,9 +34,12 @@
                 <input type="number" id="time" value="1" />
             </div>
         </div>
-        <button type="button" id="calculate-btn" onclick="calculate()">Calculate</button>
+        <button id="calculate-btn" onclick="calculate()">Calculate</button>
         <div id="result"></div>
-    </main>
+    </div>
+
+    <script src="script.js"></script>
+
 </body>
 
 </html>
