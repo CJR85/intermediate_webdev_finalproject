@@ -1,4 +1,8 @@
 {
+  "scripts": {
+    "build": "webpack",
+    "test": "jasmine"
+  },
   "devDependencies": {
     "html-webpack-plugin": "^5.6.8",
     "jasmine": "^7.0.0",
